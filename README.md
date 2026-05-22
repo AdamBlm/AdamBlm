@@ -80,7 +80,7 @@ My recent work explores **vision transformers (ViT)**, **self-supervised learnin
 
 ## 📫 Contact
 
-📧 Email: **adambenlemlih [AT] gmail [DOT] com**  
+📧 Email: **adam [AT] meetdavis [DOT] com**  
 💻 GitHub: <a href="https://github.com/AdamBlm">github.com/AdamBlm</a>  
 
 ---
